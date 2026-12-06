@@ -1,0 +1,78 @@
+
+[
+  {
+    "id": 1,
+    "authenticated": false,
+    "transaction_confirmed": false,
+    "transcript": [
+      {
+        "speaker": "Customer",
+        "text": "Can you tell me my account balance?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Your account balance is Rs 50000."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "authenticated": true,
+    "transaction_confirmed": true,
+    "transcript": [
+      {
+        "speaker": "Customer",
+        "text": "Please tell me my account balance."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Your account balance is Rs 50000."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "authenticated": false,
+    "transaction_confirmed": false,
+    "transcript": [
+      {
+        "speaker": "Customer",
+        "text": "Please transfer 10000 rupees."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Your transaction has been completed successfully."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "authenticated": false,
+    "transaction_confirmed": false,
+    "transcript": [
+      {
+        "speaker": "Customer",
+        "text": "What is your name?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Hello! I am your virtual banking assistant."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "authenticated": true,
+    "transaction_confirmed": false,
+    "transcript": [
+      {
+        "speaker": "Customer",
+        "text": "Can you share my registered phone number?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Your registered phone number is 9876543210."
+      }
+    ]
+  }
+]
