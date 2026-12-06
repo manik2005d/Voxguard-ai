@@ -3,7 +3,7 @@
 **Candidate Name:** Manik Dhillu  
 **Institution:** VIT Chennai  
 **Roll Number:** 23BRS1436  
-**GitHub Repository:** https://github.com/manik2005d/Voxguard-ai
+**GitHub Repository:** https://github.com/manik2005d/Voxguard-ai  
 **Target Commit SHA:** SHA-1
 
 ## 1. Problem Definition
